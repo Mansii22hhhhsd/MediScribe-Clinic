@@ -82,18 +82,4 @@ streamlit run main.py
 Open the local URL generated in the terminal (usually `http://localhost:8501`).
 
 ---
-
-## 🚢 Quick Deployment to Vercel (To Get Your Live Link)
-
-1. Push this repository to your GitHub account.
-2. Sign in to **[Vercel](https://vercel.com/)** with GitHub.
-3. Click **"Add New..."** $\rightarrow$ **Project** and select `MediScribe-Clinic`.
-4. Add your **Environment Variable**:
-   - `GEMINI_API_KEY`: `your_gemini_api_key`
-5. Click **Deploy**.
-6. Replace `https://your-live-link.vercel.app` in this README with your deployed Vercel domain!
-
----
-
-## 📄 License
-This project is licensed under the [MIT License](LICENSE).
+der the [MIT License](LICENSE).
